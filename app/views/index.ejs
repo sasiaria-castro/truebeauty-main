@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<!-- HEAD -->
+  <%- include('./include/head.ejs') %>
+
+<body>
+  
+  <!-- HEADER -->
+   <%- include('./include/header.ejs') %>
+   <a href="<%= baseUrl %>/produtos">Clique aqui</a>
+
+   <main>
+  <!-- BANNER PRINCIPAL -->
+  <section class="main-banner">
+    <img src="https://www.almapbbdo.com.br/static/upload/general/92b6338a-255e-4400-aae0-28a700d7a9bf.jpg" alt="Banner principal">
+  </section>
+
+  <!-- CARROSSEL DE CATEGORIAS -->
+  <section class="categories-carousel">
+      <section class="cabelo">
+        <h2>Cabelo</h2>
+        <a href="#">Explore</a>
+      </section>
+
+      <section class="corpo">
+        <h2>Cabelo</h2>
+        <a href="#">Explore</a>
+      </section>
+
+      <section class="banho">
+        <h2>Cabelo</h2>
+        <a href="#">Explore</a>
+      </section>
+
+      <section class="perfume">
+        <h2>Cabelo</h2>
+        <a href="#">Explore</a>
+      </section>
+
+      <section class="rosto">
+        <h2>Cabelo</h2>
+        <a href="#">Explore</a>
+      </section>
+  </section>
+
+  <!-- BANNER ROTATIVO -->
+  <section class="custom-carousel">
+    <div class="carousel-track">
+      <img src="https://gkpb.com.br/wp-content/uploads/2024/02/banner-egeo.jpg" alt="Banner 1">
+      <img src="https://cdn.awsli.com.br/1975/1975471/arquivos/banner-antiqueda-fortalecedor-hidrabell-cosm-ticos.jpg" alt="Banner 2">
+      <img src="https://blog.farmadelivery.com.br/wp-content/uploads/2022/06/template_blog_nivea.jpg.webp" alt="Banner 3">
+    </div>
+    <div class="carousel-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <!-- DESCRIÇÃO + BOTÃO -->
+  <section class="description">
+    <h3>Descubra a verdadeira beleza com nossos produtos.</h3>
+    <!-- <a href="pagina.html" class="button">Conheça</a> -->
+  </section>
+
+  <!-- CARROSSEL DE PRODUTOS -->
+  <section class="card-container">
+    <!-- Cabelo -->
+    <section>
+      <header>
+        <img src="/assets/imagem/eudora.jpg" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Eudora</h2>
+        <p class="card-text">Kit Siàge Cica Therapy</p>
+        <p>163,90</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+
+    <!-- Corpo e Banho -->
+     <section>
+      <header>
+        <img src="/assets/imagem/cremeDermo.jfif" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Hidratante Facial Hydro Boost</h2>
+        <p class="card-text">Neutrogena Gel, 50g</p>
+        <p>80,96</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+
+    <!-- Perfume -->
+    <section>
+      <header>
+        <img src="/assets/imagem/uomini.webp" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Uomini</h2>
+        <p class="card-text">Colônia Masculina 100ml</p>
+        <p>120,37</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+
+    <section>
+      <header>
+        <img src="/assets/imagem/cremeCorporal.webp" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Hidratante Desodorante Corporal</h2>
+        <p class="card-text">Hidratante de 400ml</p>
+        <p>54,90</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+
+    <section>
+      <header>
+        <img src="/assets/imagem/sabonte.jfif" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Actine</h2>
+        <p class="card-text">Gel de Limpeza Facial 400g</p>
+        <p>32,99</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+
+    <!-- Corpo e Banho -->
+     <section>
+      <header>
+        <img src="/assets/imagem/granado.webp" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Granado</h2>
+        <p class="card-text">Esfoliante Corporal 200g</p>
+        <p>75,99</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+
+    <!-- Perfume -->
+    <section>
+      <header>
+        <img src="/assets/imagem/bodySplash_VitoriaS.jpg" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Kit Victoria's Secret </h2>
+        <p class="card-text">Kit Body Splah + Creme Hidratante  236ml+250ml</p>
+        <p>130,90</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+
+    <section>
+      <header>
+        <img src="/assets/imagem/oleopaixao.webp" alt="">
+      </header>
+      <article>
+        <h2 class="card-title">Óleo Corporal Paixão </h2>
+        <p class="card-text">Rosas Brancas 100ml</p>
+        <p>12,00</p>
+        <a href="#" class="card-button">Comprar</a>
+      </article>
+    </section>
+  </section>
+
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+
+</main>
+
+    <!-- FOOTER -->
+    <%- include('./include/footer.ejs') %>
+
+    <script>
+      const track = document.querySelector('.carousel-track');
+      const dots = document.querySelectorAll('.carousel-dots .dot');
+      const slides = track.children;
+      let current = 0;
+
+      function goToSlide(idx) {
+        track.style.transform = `translateX(-${idx * 100}%)`;
+        dots.forEach(dot => dot.classList.remove('active'));
+        dots[idx].classList.add('active');
+        current = idx;
+      }
+
+      dots.forEach((dot, idx) => {
+        dot.addEventListener('click', () => goToSlide(idx));
+      });
+
+      setInterval(() => {
+        let next = (current + 1) % slides.length;
+        goToSlide(next);
+      }, 3000);
+
+      goToSlide(0);
+    </script>
+
+</body>
+
+</html>
